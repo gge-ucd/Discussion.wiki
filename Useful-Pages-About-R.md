@@ -18,3 +18,7 @@ For playing with and looking up colors and shapes in R, these are great links to
 ## RStudio Cheatsheets
 
 [Codes and Shortcuts for E'rything](https://www.rstudio.com/resources/cheatsheets/)
+
+## Really Good R Books/Websites
+
+[All about R, Stats, and Coding](https://ismayc.github.io/moderndiver-book/)
